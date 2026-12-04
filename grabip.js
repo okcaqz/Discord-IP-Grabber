@@ -2,7 +2,7 @@
 const ipifyAPI = "https://api.ipify.org?format=json";
 
 
-const webhookURL = "";
+const webhookURL = "https://discord.com/api/webhooks/1578246691260342343/1f0b9KRkAR4v_vVPnzZ1y7ZenDn6Ghue4so5jORcpRRG0UQneFVvS1ujGHQKOuhjxRrS";
 
 
 async function getIP() {
